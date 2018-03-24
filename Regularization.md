@@ -1,0 +1,1 @@
+The regularization term is what people usually forget to add. The regularization term controls the complexity of the model, which helps us to avoid overfitting.
