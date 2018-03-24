@@ -17,3 +17,7 @@ These are ensemble methods which uses a combination of models to improve the cla
 - XGB allow users to define custom optimization objectives and evaluation criteria.
 - In XGB, we can define split upto maximum depth. But in Boosting would stop splitting a node when it encounters a negative loss in the split 
 - XGB allows user to run a cross-validation at each iteration
+
+### You may be wondering how can XGB do parallel processing when the models are built sequentially. 
+This has been achieved by parallelizing split, i.e by sorting all the features globally and then scanning linearly to find the best split. 
+- The concept implementation can be explored from [this](https://github.com/dmlc/xgboost) link. 
