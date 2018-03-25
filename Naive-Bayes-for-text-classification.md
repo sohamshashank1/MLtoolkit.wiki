@@ -1,0 +1,1 @@
+Nice video explaining NB for movie review classification: https://www.youtube.com/watch?v=EGKeC2S44Rs 
