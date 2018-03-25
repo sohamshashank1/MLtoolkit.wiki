@@ -5,7 +5,7 @@ Double Metaphone technology does have its limitations and drawbacks.
 
 (Primary Key = Primary Key) = Strongest Match
 (Secondary Key = Primary Key) = Normal Match
-(Primary Key = Secondary Key) = Normal Match
+(Primary Key = Secondary Key) = Normal Match 
 (Alternate Key = Alternate Key) = Minimal Match
 
 * Double Metaphone may not match grossly misspelled words that seriously alter the phonetic structure of the word
