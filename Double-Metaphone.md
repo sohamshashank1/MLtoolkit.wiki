@@ -3,10 +3,10 @@ Double Metaphone technology does have its limitations and drawbacks.
 * Double Metaphone was designed for searching lists of proper names rather than large amounts of text.
 * The ranking ability of Double Metaphone is very poor; however it is still much more powerful than that of Soundex or any other sound indexing system. The three match levels are described below.
 
-(Primary Key = Primary Key) = Strongest Match
-(Secondary Key = Primary Key) = Normal Match
-(Primary Key = Secondary Key) = Normal Match 
-(Alternate Key = Alternate Key) = Minimal Match
+* (Primary Key = Primary Key) = Strongest Match
+* (Secondary Key = Primary Key) = Normal Match
+* (Primary Key = Secondary Key) = Normal Match 
+* (Alternate Key = Alternate Key) = Minimal Match
 
 * Double Metaphone may not match grossly misspelled words that seriously alter the phonetic structure of the word
 
