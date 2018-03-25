@@ -1,0 +1,2 @@
+The representation of NN: https://gormanalysis.com/introduction-to-neural-networks/
+* Good idea to choose initial weights of a neural network from the range (−1/√d,1/√d), where d is the number of inputs to a given neuron and the inputs are normalized between 0 and 1. 
